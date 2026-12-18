@@ -1,10 +1,13 @@
 # EEG, dementia severity and Alzheimer's disease versus frontotemporal dementia
 
 [![tests](https://github.com/Yousef-Nasher/eeg-ad-ftd-severity/actions/workflows/tests.yml/badge.svg)](https://github.com/Yousef-Nasher/eeg-ad-ftd-severity/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25394484.svg)](https://doi.org/10.5281/zenodo.25394484)
 
 Code for the paper:
 
 > Nasher YM, Alqumbaey M. Does EEG separate Alzheimer's disease from frontotemporal dementia beyond dementia severity? A reanalysis of an open dataset with subject-wise validation. Manuscript submitted for publication.
+
+Archived code and results: Zenodo, doi:[10.5281/zenodo.25394484](https://doi.org/10.5281/zenodo.25394484).
 
 ## The question
 

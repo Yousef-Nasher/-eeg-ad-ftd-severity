@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or the baselineaudit package, please cite the paper and the two datasets."
 title: "EEG, dementia severity and Alzheimer's disease versus frontotemporal dementia: analysis code and the baselineaudit package"
 version: 0.1.0
-date-released: "2026-12-06"
+date-released: "2026-12-18"
+doi: 10.5281/zenodo.25394484
 license: MIT
 repository-code: "https://github.com/Yousef-Nasher/eeg-ad-ftd-severity"
 authors:
