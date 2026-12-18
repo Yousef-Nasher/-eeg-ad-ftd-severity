@@ -1,0 +1,4 @@
+Group,n,"Female, n (%)","Age, mean (SD)","MMSE, mean (SD)","MMSE, range","Rest EEG analysed, s, median (IQR)","Photic session complete, n","Photic stimulation-free EEG, s, median (IQR)",Photic recordings excluded (<10 windows)
+AD,36,24 (67),66.4 (7.9),17.8 (4.5),4-23,820 (740-887),24,216 (44-284),0
+FTD,23,9 (39),63.7 (8.2),22.2 (2.6),18-27,699 (611-822),13,165 (34-304),2
+CN,29,11 (38),67.9 (5.4),30.0 (0.0),30-30,815 (781-882),29,289 (225-341),0

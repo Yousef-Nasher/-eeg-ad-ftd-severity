@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or the baselineaudit package, please cite the paper and the two datasets."
+title: "EEG, dementia severity and Alzheimer's disease versus frontotemporal dementia: analysis code and the baselineaudit package"
+version: 0.1.0
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/Yousef-Nasher/eeg-ad-ftd-severity"
+authors:
+  - family-names: "Nasher"
+    given-names: "Yousef M."
+    affiliation: "Faculty of Medicine and Health Sciences, Sana'a University, Sana'a, Yemen"
+    orcid: "https://orcid.org/0009-0001-3704-3149"
+    email: "yousefnasher76@gmail.com"
+  - family-names: "Alqumbaey"
+    given-names: "Marwan"
+    affiliation: "Faculty of Medicine and Health Sciences, Sana'a University, Sana'a, Yemen"
+    orcid: "https://orcid.org/0009-0004-8688-9556"
+    email: "marwanalqumbaey@gmail.com"
+references:
+  - type: dataset
+    title: "A dataset of EEG recordings from: Alzheimer's disease, Frontotemporal dementia and Healthy subjects"
+    doi: 10.18112/openneuro.ds004504.v1.0.9
+    authors:
+      - family-names: "Miltiadous"
+        given-names: "Andreas"
+  - type: dataset
+    title: "A complementary dataset of open-eyes EEG recordings in a photo-stimulation setting from: Alzheimer's disease, Frontotemporal dementia and Healthy subjects"
+    doi: 10.18112/openneuro.ds006036.v1.1.0
+    authors:
+      - family-names: "Ntetska"
+        given-names: "Aimilia"

@@ -1,0 +1,5 @@
+comparison,n_AD,n_FTD,min_detectable_auc
+"AD vs FTD, all (ds004504)",36,23,0.686
+"AD vs FTD, MMSE 18-23",23,14,0.733
+"AD vs FTD, complete photic session",24,13,0.736
+"AD vs FTD, photic block only",12,10,0.79

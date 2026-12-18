@@ -1,0 +1,81 @@
+{
+  "ds004504": {
+    "n_subjects": 88,
+    "excluded": [],
+    "groups": {
+      "A": 36,
+      "C": 29,
+      "F": 23
+    },
+    "matched": {
+      "n_AD": 23,
+      "n_FTD": 14,
+      "mmse_AD_mean": 20.434782608695652,
+      "mmse_FTD_mean": 20.428571428571427,
+      "mmse_mwu_p": 1.0,
+      "age_AD_mean": 67.95652173913044,
+      "age_FTD_mean": 64.35714285714286
+    },
+    "severity": {
+      "dataset": "ds004504",
+      "eeg_spectral_to_mmse_cv_r2": -0.14444632217545028,
+      "eeg_spectral_to_mmse_cv_r": -0.114084016328376,
+      "eeg_all_to_mmse_cv_r2": -0.10303592995689045,
+      "eeg_all_to_mmse_cv_r": -0.12535904958192592,
+      "within_A_rho_probAD_vs_MMSE": 0.009323136095951402,
+      "within_A_p": 0.9569624673847715,
+      "within_F_rho_probAD_vs_MMSE": -0.3014725674771496,
+      "within_F_p": 0.1621253723043737
+    },
+    "attenuation_top6": 0.36492056945885765,
+    "n_features_tested": 84,
+    "n_fdr_sig_unadj": 0,
+    "n_fdr_sig_adj": 0,
+    "complete_photic_session": {
+      "C": 29,
+      "A": 24,
+      "F": 13
+    }
+  },
+  "ds006036": {
+    "n_subjects": 86,
+    "excluded": [
+      "sub-070",
+      "sub-087"
+    ],
+    "groups": {
+      "A": 36,
+      "C": 29,
+      "F": 21
+    },
+    "matched": {
+      "n_AD": 23,
+      "n_FTD": 13,
+      "mmse_AD_mean": 20.434782608695652,
+      "mmse_FTD_mean": 20.307692307692307,
+      "mmse_mwu_p": 0.8466102450027287,
+      "age_AD_mean": 67.95652173913044,
+      "age_FTD_mean": 64.15384615384616
+    },
+    "severity": {
+      "dataset": "ds006036",
+      "eeg_spectral_to_mmse_cv_r2": -0.06966117660015572,
+      "eeg_spectral_to_mmse_cv_r": -0.10422916373315846,
+      "eeg_all_to_mmse_cv_r2": -0.029093524836858852,
+      "eeg_all_to_mmse_cv_r": 0.09181869072425596,
+      "within_A_rho_probAD_vs_MMSE": -0.11371599801540724,
+      "within_A_p": 0.5090203728991616,
+      "within_F_rho_probAD_vs_MMSE": -0.25194247327246394,
+      "within_F_p": 0.2705741061521365
+    },
+    "attenuation_top6": 0.2248313095692812,
+    "n_features_tested": 84,
+    "n_fdr_sig_unadj": 0,
+    "n_fdr_sig_adj": 0,
+    "complete_photic_session": {
+      "C": 29,
+      "A": 24,
+      "F": 13
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "EEG, dementia severity and Alzheimer's disease versus frontotemporal dementia: analysis code and the baselineaudit package",
+  "upload_type": "software",
+  "description": "Analysis code, derived features, results and figures for the paper 'Does EEG separate Alzheimer's disease from frontotemporal dementia beyond dementia severity? A reanalysis of an open dataset with subject-wise validation', plus the baselineaudit package (Python and R). Uses OpenNeuro ds004504 v1.0.9 and ds006036 v1.1.0 (CC0).",
+  "creators": [
+    {
+      "name": "Nasher, Yousef M.",
+      "affiliation": "Faculty of Medicine and Health Sciences, Sana'a University, Sana'a, Yemen",
+      "orcid": "0009-0001-3704-3149"
+    },
+    {
+      "name": "Alqumbaey, Marwan",
+      "affiliation": "Faculty of Medicine and Health Sciences, Sana'a University, Sana'a, Yemen",
+      "orcid": "0009-0004-8688-9556"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "EEG",
+    "Alzheimer's disease",
+    "frontotemporal dementia",
+    "MMSE",
+    "data leakage",
+    "machine learning",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds004504.v1.0.9",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds006036.v1.1.0",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Package: baselineaudit
+Type: Package
+Title: Check Whether Features Beat and Add to a Clinical Baseline Score
+Version: 0.1.0
+Authors@R: c(
+    person("Yousef M.", "Nasher", email = "yousefnasher76@gmail.com",
+           role = c("aut", "cre"), comment = c(ORCID = "0009-0001-3704-3149")),
+    person("Marwan", "Alqumbaey", email = "marwanalqumbaey@gmail.com",
+           role = "aut", comment = c(ORCID = "0009-0004-8688-9556")))
+Description: Person-level checks for classification studies in small clinical
+    cohorts: the AUC of a clinical score alone, the cross-validated AUC of a
+    feature set, whether the features add to the clinical score, a
+    likelihood-ratio test, an analysis in people matched on the clinical score,
+    and a comparison of record-wise with person-wise cross-validation. Uses
+    base R only. Mirrors the Python package of the same name.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: stats
+Suggests: testthat (>= 3.0.0), jsonlite
+Config/testthat/edition: 3
+URL: https://github.com/Yousef-Nasher/eeg-ad-ftd-severity

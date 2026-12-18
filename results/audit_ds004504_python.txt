@@ -1,0 +1,6 @@
+Baseline audit
+  Covariate alone (no fitting):  AUC 0.81 (0.69 to 0.91)
+  Features alone (person-wise):  AUC 0.55 (0.40 to 0.69), p = 0.294
+  Added to covariate:            dAUC -0.006 (-0.025 to +0.009), p = 0.544
+  Likelihood-ratio test:         chi2 8.1 (df 5), p = 0.151
+  Matched on covariate 18 to 23 (23/14): AUC 0.40 (0.26 to 0.56), p = 0.713
